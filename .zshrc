@@ -70,6 +70,7 @@ PROMPT='%F{green}%n@%m%f:%F{blue}%~%f %# '
 # ============================================================
 
 alias pn="pnpm"
+alias cpi="choco-pi"
 
 if command -v lsd >/dev/null 2>&1; then
   alias ll="lsd -l"
@@ -149,11 +150,3 @@ esac
 if command -v zoxide >/dev/null 2>&1; then
   eval "$(zoxide init zsh)"
 fi
-
-# pnpm
-export PNPM_HOME="/Users/dodok/Library/pnpm"
-case ":$PATH:" in
-  *":$PNPM_HOME/bin:"*) ;;
-  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
-esac
-# pnpm end
