@@ -1,15 +1,16 @@
 # Dotfiles
 
+`.claude/CLAUDE.md`와 `.codex/AGENTS.md`는 choco-pi의 `~/.choco-pi/agent/agent-styles/sherry.md`를 그대로 복사한 파일이다. 원본을 수정하면 두 파일에 다시 복사한다.
+
 ## claude
 
 ```zsh
-mkdir -p ~/.claude/commands
+mkdir -p ~/.claude
 
-ln -sf "$PWD/.claude/commands/commit.md" ~/.claude/commands/commit.md
 ln -sf "$PWD/.claude/CLAUDE.md" ~/.claude/CLAUDE.md
 
 claude mcp add -s user -t http deepwiki https://mcp.deepwiki.com/mcp
-````
+```
 
 ## codex
 
